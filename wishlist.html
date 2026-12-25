@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+
+<title>My Wishlist | NovaMart</title>
+
+<link rel="stylesheet" href="css/style.css">
+
+<script src="js/products.js" defer></script>
+<script src="js/app.js" defer></script>
+<script src="js/wishlist.js" defer></script>
+
+
+</head>
+
+<body>
+
+
+<header class="site-header">
+
+    <nav class="navbar container">
+
+        <a href="index.html" class="logo">
+            Nova<span>Mart</span>
+        </a>
+
+        <div class="nav-actions">
+
+            <a href="products.html" class="login-link">
+                Continue Shopping
+            </a>
+
+            <a href="order-history.html" class="login-link">
+                My Orders
+            </a>
+
+            <a href="cart.html" class="cart-link">
+                🛒 Cart
+                <span id="cart-count">0</span>
+            </a>
+
+        </div>
+
+    </nav>
+
+</header>
+
+
+<main class="container wishlist-page">
+
+    <section class="wishlist-heading">
+
+        <p class="eyebrow">YOUR FAVORITES</p>
+
+        <h1>My Wishlist ❤️</h1>
+
+        <p>
+            Keep your favorite products in one place and add them
+            to your cart whenever you're ready.
+        </p>
+
+    </section>
+
+
+    <div class="wishlist-toolbar">
+
+        <h2>Saved Products</h2>
+
+        <span id="wishlist-count">0 products</span>
+
+    </div>
+
+
+    <section
+        id="wishlist-products"
+        class="wishlist-products"
+        aria-live="polite"
+    ></section>
+
+
+    <section id="wishlist-empty" class="wishlist-empty" hidden>
+
+        <div class="wishlist-empty-icon">💝</div>
+
+        <h2>Your wishlist is waiting!</h2>
+
+        <p>
+            You haven't saved any products yet.
+            Explore NovaMart and add your favorite items.
+        </p>
+
+        <a href="products.html" class="wishlist-shop-button">
+            Explore Products
+        </a>
+
+    </section>
+
+</main>
+
+
+<footer class="site-footer">
+
+    <div class="container footer-content">
+
+        <div>
+            <a href="index.html" class="logo footer-logo">
+                Nova<span>Mart</span>
+            </a>
+
+            <p>Save your favorites. Shop when you're ready.</p>
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        <p>© 2026 NovaMart | Educational Mini-Project</p>
+    </div>
+
+</footer>
+
+
+</body>
+
+</html>

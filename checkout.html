@@ -1,0 +1,501 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+
+<meta name="description" content="Complete your NovaMart order securely.">
+
+<title>Checkout | NovaMart</title>
+
+<link rel="stylesheet" href="css/style.css">
+
+<script src="js/products.js" defer></script>
+<script src="js/app.js" defer></script>
+<script src="js/checkout.js" defer></script>
+
+
+</head>
+
+<body>
+
+
+<!-- HEADER -->
+
+<header class="site-header">
+
+    <nav class="navbar container">
+
+        <a href="index.html" class="logo">
+            Nova<span>Mart</span>
+        </a>
+
+        <div class="nav-actions">
+
+            <a href="products.html" class="login-link">
+                Continue Shopping
+            </a>
+
+            <a href="cart.html" class="cart-link">
+                🛒 Cart
+                <span id="cart-count">0</span>
+            </a>
+
+        </div>
+
+    </nav>
+
+</header>
+
+
+<!-- MAIN CHECKOUT -->
+
+<main class="container checkout-page">
+
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+
+        <a href="index.html">Home</a>
+
+        <span>/</span>
+
+        <a href="cart.html">Cart</a>
+
+        <span>/</span>
+
+        <span>Checkout</span>
+
+    </nav>
+
+
+    <div class="checkout-heading">
+
+        <p class="eyebrow">ALMOST THERE!</p>
+
+        <h1>Complete Your Order</h1>
+
+        <p>
+            Enter your delivery information and select a payment method.
+        </p>
+
+    </div>
+
+
+    <div id="checkout-message" role="alert"></div>
+
+
+    <form id="checkout-form" class="checkout-layout" novalidate>
+
+        <!-- LEFT SIDE: CUSTOMER INFORMATION -->
+
+        <div class="checkout-form-column">
+
+            <!-- CUSTOMER DETAILS -->
+
+            <section class="checkout-card">
+
+                <div class="checkout-card-heading">
+
+                    <span class="checkout-step">1</span>
+
+                    <div>
+                        <h2>Contact Information</h2>
+
+                        <p>
+                            Where can we send your order updates?
+                        </p>
+                    </div>
+
+                </div>
+
+
+                <div class="form-grid">
+
+                    <div class="form-group full-width">
+
+                        <label for="customer-name">
+                            Full Name *
+                        </label>
+
+                        <input
+                            type="text"
+                            id="customer-name"
+                            name="customerName"
+                            placeholder="Enter your full name"
+                            autocomplete="name"
+                            minlength="2"
+                            maxlength="100"
+                            required
+                        >
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label for="customer-email">
+                            Email Address *
+                        </label>
+
+                        <input
+                            type="email"
+                            id="customer-email"
+                            name="customerEmail"
+                            placeholder="you@example.com"
+                            autocomplete="email"
+                            maxlength="254"
+                            required
+                        >
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label for="customer-phone">
+                            Mobile Number *
+                        </label>
+
+                        <input
+                            type="tel"
+                            id="customer-phone"
+                            name="customerPhone"
+                            placeholder="10-digit mobile number"
+                            autocomplete="tel"
+                            inputmode="numeric"
+                            pattern="[6-9][0-9]{9}"
+                            maxlength="10"
+                            required
+                        >
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- DELIVERY ADDRESS -->
+
+            <section class="checkout-card">
+
+                <div class="checkout-card-heading">
+
+                    <span class="checkout-step">2</span>
+
+                    <div>
+                        <h2>Delivery Address</h2>
+
+                        <p>
+                            Where should we deliver your products?
+                        </p>
+                    </div>
+
+                </div>
+
+
+                <div class="form-grid">
+
+                    <div class="form-group full-width">
+
+                        <label for="address">
+                            House Number and Street *
+                        </label>
+
+                        <input
+                            type="text"
+                            id="address"
+                            name="address"
+                            placeholder="House number, street, area"
+                            autocomplete="street-address"
+                            minlength="5"
+                            maxlength="200"
+                            required
+                        >
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label for="city">
+                            City *
+                        </label>
+
+                        <input
+                            type="text"
+                            id="city"
+                            name="city"
+                            placeholder="Enter your city"
+                            autocomplete="address-level2"
+                            maxlength="100"
+                            required
+                        >
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label for="state">
+                            State *
+                        </label>
+
+                        <input
+                            type="text"
+                            id="state"
+                            name="state"
+                            placeholder="Enter your state"
+                            autocomplete="address-level1"
+                            maxlength="100"
+                            required
+                        >
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label for="pincode">
+                            PIN Code *
+                        </label>
+
+                        <input
+                            type="text"
+                            id="pincode"
+                            name="pincode"
+                            placeholder="6-digit PIN code"
+                            inputmode="numeric"
+                            autocomplete="postal-code"
+                            pattern="[0-9]{6}"
+                            maxlength="6"
+                            required
+                        >
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- PAYMENT METHOD -->
+
+            <section class="checkout-card">
+
+                <div class="checkout-card-heading">
+
+                    <span class="checkout-step">3</span>
+
+                    <div>
+                        <h2>Payment Method</h2>
+
+                        <p>
+                            Choose how you would like to pay.
+                        </p>
+                    </div>
+
+                </div>
+
+
+                <div class="payment-options">
+
+                    <label class="payment-option">
+
+                        <input
+                            type="radio"
+                            name="paymentMethod"
+                            value="COD"
+                            checked
+                        >
+
+                        <span class="payment-icon">💵</span>
+
+                        <span class="payment-text">
+
+                            <strong>Cash on Delivery</strong>
+
+                            <small>
+                                Pay when your order arrives.
+                            </small>
+
+                        </span>
+
+                    </label>
+
+
+                    <label class="payment-option">
+
+                        <input
+                            type="radio"
+                            name="paymentMethod"
+                            value="UPI"
+                        >
+
+                        <span class="payment-icon">📱</span>
+
+                        <span class="payment-text">
+
+                            <strong>UPI</strong>
+
+                            <small>
+                                Demo selection only. No payment is processed.
+                            </small>
+
+                        </span>
+
+                    </label>
+
+
+                    <label class="payment-option">
+
+                        <input
+                            type="radio"
+                            name="paymentMethod"
+                            value="Card"
+                        >
+
+                        <span class="payment-icon">💳</span>
+
+                        <span class="payment-text">
+
+                            <strong>Credit / Debit Card</strong>
+
+                            <small>
+                                Demo selection only. No card details required.
+                            </small>
+
+                        </span>
+
+                    </label>
+
+                </div>
+
+                <p class="payment-disclaimer">
+                    This educational demo does not process real payments.
+                </p>
+
+            </section>
+
+        </div>
+
+
+        <!-- RIGHT SIDE: ORDER SUMMARY -->
+
+        <aside class="checkout-summary">
+
+            <h2>Order Summary</h2>
+
+            <p class="checkout-summary-subtitle">
+                Review your items before placing your order.
+            </p>
+
+
+            <div id="checkout-items">
+
+                <p>Loading your items...</p>
+
+            </div>
+
+
+            <div class="checkout-summary-divider"></div>
+
+
+            <div class="checkout-price-row">
+
+                <span>Subtotal</span>
+
+                <span id="checkout-subtotal">₹0</span>
+
+            </div>
+
+
+            <div class="checkout-price-row">
+
+                <span>Delivery</span>
+
+                <span id="checkout-delivery">FREE</span>
+
+            </div>
+
+
+            <div class="checkout-summary-divider"></div>
+
+
+            <div class="checkout-price-row checkout-grand-total">
+
+                <strong>Total Amount</strong>
+
+                <strong id="checkout-total">₹0</strong>
+
+            </div>
+
+
+            <button
+                type="submit"
+                id="place-order-button"
+                class="checkout-button place-order-button"
+                disabled
+            >
+                Place Order →
+            </button>
+
+
+            <p class="checkout-security-note">
+                🔒 Demo checkout — no real payment is collected.
+            </p>
+
+
+            <a href="cart.html" class="back-to-cart">
+                ← Return to Shopping Cart
+            </a>
+
+        </aside>
+
+    </form>
+
+</main>
+
+
+<!-- FOOTER -->
+
+<footer class="site-footer">
+
+    <div class="container footer-content">
+
+        <div>
+
+            <a href="index.html" class="logo footer-logo">
+                Nova<span>Mart</span>
+            </a>
+
+            <p>Your destination for discovering great products.</p>
+
+        </div>
+
+        <div class="footer-links">
+
+            <a href="index.html">Home</a>
+
+            <a href="products.html">Products</a>
+
+            <a href="cart.html">Cart</a>
+
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+
+        <p>© 2026 NovaMart | Educational Mini-Project</p>
+
+    </div>
+
+</footer>
+
+
+</body>
+
+</html>

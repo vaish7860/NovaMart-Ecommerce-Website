@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Sign in to your NovaMart account.">
+
+    <title>My Account | NovaMart</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <script src="js/app.js" defer></script>
+    <script src="js/login.js" defer></script>
+</head>
+
+<body>
+
+<header class="site-header">
+    <nav class="navbar container">
+
+        <a href="index.html" class="logo">
+            Nova<span>Mart</span>
+        </a>
+
+        <div class="nav-actions">
+            <a href="products.html" class="login-link">Products</a>
+
+            <a href="cart.html" class="cart-link">
+                🛒 Cart <span id="cart-count">0</span>
+            </a>
+        </div>
+
+    </nav>
+</header>
+
+<main class="container login-page">
+
+    <!-- Login Form -->
+    <section class="login-card" id="login-section">
+
+        <p class="eyebrow">WELCOME TO NOVAMART</p>
+
+        <h1>My Account</h1>
+
+        <p>Sign in to continue shopping with us.</p>
+
+        <form id="login-form">
+
+            <div>
+                <label for="email">Email</label>
+                <input type="email" id="email" required>
+            </div>
+
+            <div>
+                <label for="password">Password</label>
+                <input type="password" id="password" required>
+            </div>
+
+            <button type="submit">Sign In</button>
+
+            <p id="login-message" role="status"></p>
+
+        </form>
+
+        <p>
+            <a href="#forgot" id="forgot-link">Forgot Password?</a>
+        </p>
+
+        <p class="register-text">
+            Don't have an account?
+            <a href="#register" id="register-link">Create an account</a>
+        </p>
+
+    </section>
+
+
+    <!-- Registration Form -->
+    <section class="login-card" id="register" style="display: none;">
+
+        <h2>Create Account</h2>
+
+        <p>Register to start shopping with NovaMart.</p>
+
+        <form id="register-form">
+
+            <div>
+                <label for="register-name">Full Name</label>
+                <input type="text" id="register-name" required>
+            </div>
+
+            <div>
+                <label for="register-email">Email</label>
+                <input type="email" id="register-email" required>
+            </div>
+
+            <div>
+                <label for="register-password">Password</label>
+                <input type="password" id="register-password" required>
+            </div>
+
+            <button type="submit">Create Account</button>
+
+            <p id="register-message" role="status"></p>
+
+        </form>
+
+        <p>
+            Already have an account?
+            <a href="#login" id="login-link">Sign In</a>
+        </p>
+
+    </section>
+
+
+    <!-- Forgot Password Form -->
+    <section class="login-card" id="forgot-section" style="display: none;">
+
+        <h2>Forgot Password?</h2>
+
+        <p>Enter your registered email address.</p>
+
+        <form id="forgot-form">
+
+            <div>
+                <label for="forgot-email">Email</label>
+                <input type="email" id="forgot-email" required>
+            </div>
+
+            <button type="submit">Request Reset</button>
+
+            <p id="forgot-message" role="status"></p>
+
+        </form>
+
+        <p>
+            <a href="#login" id="back-to-login">Back to Sign In</a>
+        </p>
+
+    </section>
+
+
+    <!-- Reset Password Form -->
+    <section class="login-card" id="reset-section" style="display: none;">
+
+        <h2>Reset Password</h2>
+
+        <p>Enter the reset token and your new password.</p>
+
+        <form id="reset-form">
+
+            <div>
+                <label for="reset-token">Reset Token</label>
+                <input type="text" id="reset-token" required>
+            </div>
+
+            <div>
+                <label for="new-password">New Password</label>
+                <input type="password" id="new-password" required>
+            </div>
+
+            <div>
+                <label for="confirm-password">Confirm Password</label>
+                <input type="password" id="confirm-password" required>
+            </div>
+
+            <button type="submit">Reset Password</button>
+
+            <p id="reset-message" role="status"></p>
+
+        </form>
+
+        <p>
+            <a href="#login" id="reset-login-link">Back to Sign In</a>
+        </p>
+
+    </section>
+
+</main>
+
+<footer class="site-footer">
+
+    <div class="footer-bottom">
+        <p>© 2026 NovaMart | Educational Mini-Project</p>
+    </div>
+
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+
+<meta name="description" content="Review your NovaMart shopping cart and manage your order.">
+
+<title>Shopping Cart | NovaMart</title>
+
+<link rel="stylesheet" href="css/style.css">
+
+<script src="js/products.js" defer></script>
+<script src="js/app.js" defer></script>
+<script src="js/cart.js" defer></script>
+```
+
+</head>
+
+<body>
+
+```
+<!-- HEADER -->
+<header class="site-header">
+
+    <nav class="navbar container">
+
+        <a href="index.html" class="logo">
+            Nova<span>Mart</span>
+        </a>
+
+        <form class="search-form" id="search-form">
+
+            <input
+                type="search"
+                id="search-input"
+                placeholder="Search for products..."
+                aria-label="Search products"
+            >
+
+            <button type="submit" aria-label="Search">
+                🔍
+            </button>
+
+        </form>
+
+        <div class="nav-actions">
+
+            <button
+                id="theme-toggle"
+                class="theme-toggle"
+                type="button"
+                aria-label="Toggle dark mode"
+            >
+                🌙
+            </button>
+
+            <a href="products.html" class="login-link">
+                Products
+            </a>
+
+            <a href="cart.html" class="cart-link">
+                🛒 Cart
+                <span id="cart-count">0</span>
+            </a>
+
+        </div>
+
+    </nav>
+
+</header>
+
+
+<!-- MAIN CART CONTENT -->
+<main class="container cart-page">
+
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="index.html">Home</a>
+        <span>/</span>
+        <span>Shopping Cart</span>
+    </nav>
+
+
+    <div class="cart-page-heading">
+
+        <div>
+            <p class="eyebrow">YOUR SHOPPING BAG</p>
+            <h1>Shopping Cart</h1>
+            <p class="cart-subtitle">
+                Review your items before continuing.
+            </p>
+        </div>
+
+        <a href="products.html" class="continue-shopping">
+            ← Continue Shopping
+        </a>
+
+    </div>
+
+
+    <div class="cart-layout">
+
+        <!-- CART ITEMS -->
+        <section class="cart-items-section">
+
+            <div class="cart-section-heading">
+                <h2>Your Items</h2>
+
+                <span id="cart-items-count">
+                    0 items
+                </span>
+            </div>
+
+            <div id="cart-items-container">
+
+                <p class="loading-message">
+                    Loading your cart...
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- PRICE SUMMARY -->
+        <aside class="cart-summary">
+
+            <h2>Order Summary</h2>
+
+            <div class="summary-row">
+                <span>Subtotal</span>
+                <span id="cart-subtotal">₹0</span>
+            </div>
+
+            <div class="summary-row">
+                <span>Discount</span>
+                <span id="cart-discount">− ₹0</span>
+            </div>
+
+            <div class="summary-row">
+                <span>Delivery</span>
+                <span id="cart-delivery">FREE</span>
+            </div>
+
+            <div class="summary-divider"></div>
+
+            <div class="summary-row summary-total">
+                <span>Total</span>
+                <span id="cart-total">₹0</span>
+            </div>
+
+            <p class="delivery-note" id="delivery-note">
+                Free delivery on orders of ₹999 or more.
+            </p>
+
+            <button
+                type="button"
+                id="checkout-button"
+                class="checkout-button"
+                disabled
+            >
+                Proceed to Checkout →
+            </button>
+
+            <p class="secure-checkout-note">
+                🔒 Secure checkout experience
+            </p>
+
+        </aside>
+
+    </div>
+
+</main>
+
+
+<!-- FOOTER -->
+<footer class="site-footer">
+
+    <div class="container footer-content">
+
+        <div>
+            <a href="index.html" class="logo footer-logo">
+                Nova<span>Mart</span>
+            </a>
+
+            <p>Your destination for discovering great products.</p>
+        </div>
+
+        <div class="footer-links">
+            <a href="index.html">Home</a>
+            <a href="products.html">Products</a>
+            <a href="cart.html">Shopping Cart</a>
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        <p>© 2026 NovaMart | Educational Mini-Project</p>
+    </div>
+
+</footer>
+
+
+</body>
+
+</html>

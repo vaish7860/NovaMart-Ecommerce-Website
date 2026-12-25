@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+
+<meta name="description"
+      content="Browse electronics, fashion, footwear, and more at NovaMart.">
+
+<title>All Products | NovaMart</title>
+
+<link rel="stylesheet" href="css/style.css">
+
+<script src="js/products.js" defer></script>
+<script src="js/app.js" defer></script>
+<script src="js/catalog.js" defer></script>
+
+
+</head>
+
+<body>
+
+
+<!-- HEADER -->
+<header class="site-header">
+
+    <nav class="navbar container">
+
+        <a href="index.html" class="logo">
+            Nova<span>Mart</span>
+        </a>
+
+        <form class="search-form" id="search-form">
+
+            <input
+                type="search"
+                id="search-input"
+                placeholder="Search for products..."
+                aria-label="Search products"
+            >
+
+            <button type="submit" aria-label="Search">
+                🔍
+            </button>
+
+        </form>
+
+        <div class="nav-actions">
+
+            <button
+                id="theme-toggle"
+                class="theme-toggle"
+                type="button"
+                aria-label="Toggle dark mode"
+            >
+                🌙
+            </button>
+
+            <a href="index.html" class="login-link">
+                Home
+            </a>
+
+            <a href="cart.html" class="cart-link">
+                🛒 Cart
+                <span id="cart-count">0</span>
+            </a>
+
+        </div>
+
+    </nav>
+
+    <div class="category-navigation">
+
+        <div class="container category-navigation-inner">
+
+            <a href="products.html">All Products</a>
+
+            <a href="products.html?category=electronics">
+                Electronics
+            </a>
+
+            <a href="products.html?category=fashion">
+                Fashion
+            </a>
+
+            <a href="products.html?category=footwear">
+                Footwear
+            </a>
+
+            <a href="products.html?category=accessories">
+                Accessories
+            </a>
+
+            <a href="products.html?category=home">
+                Home & Living
+            </a>
+
+        </div>
+
+    </div>
+
+</header>
+
+
+<!-- PAGE INTRODUCTION -->
+<main>
+
+    <section class="catalog-intro container">
+
+        <p class="eyebrow">EXPLORE NOVAMART</p>
+
+        <h1>Discover Our Products</h1>
+
+        <p>
+            Explore our collection and find something you'll love.
+        </p>
+
+    </section>
+
+
+    <!-- PRODUCT CATALOG -->
+    <section class="container catalog-layout">
+
+        <!-- FILTER SIDEBAR -->
+        <aside class="filter-sidebar">
+
+            <div class="filter-heading">
+
+                <h2>Filters</h2>
+
+                <button
+                    type="button"
+                    id="clear-filters"
+                    class="clear-filters"
+                >
+                    Clear All
+                </button>
+
+            </div>
+
+
+            <!-- CATEGORY FILTER -->
+            <div class="filter-group">
+
+                <h3>Category</h3>
+
+                <label class="filter-option">
+                    <input
+                        type="checkbox"
+                        name="category"
+                        value="electronics"
+                    >
+                    Electronics
+                </label>
+
+                <label class="filter-option">
+                    <input
+                        type="checkbox"
+                        name="category"
+                        value="fashion"
+                    >
+                    Fashion
+                </label>
+
+                <label class="filter-option">
+                    <input
+                        type="checkbox"
+                        name="category"
+                        value="footwear"
+                    >
+                    Footwear
+                </label>
+
+                <label class="filter-option">
+                    <input
+                        type="checkbox"
+                        name="category"
+                        value="accessories"
+                    >
+                    Accessories
+                </label>
+
+                <label class="filter-option">
+                    <input
+                        type="checkbox"
+                        name="category"
+                        value="home"
+                    >
+                    Home & Living
+                </label>
+
+            </div>
+
+
+            <!-- PRICE FILTER -->
+            <div class="filter-group">
+
+                <h3>Price Range</h3>
+
+                <div class="price-inputs">
+
+                    <label>
+                        Min (₹)
+                        <input
+                            type="number"
+                            id="min-price"
+                            min="0"
+                            value="0"
+                        >
+                    </label>
+
+                    <label>
+                        Max (₹)
+                        <input
+                            type="number"
+                            id="max-price"
+                            min="0"
+                            value="5000"
+                        >
+                    </label>
+
+                </div>
+
+            </div>
+
+
+            <!-- RATING FILTER -->
+            <div class="filter-group">
+
+                <h3>Minimum Rating</h3>
+
+                <select id="rating-filter">
+
+                    <option value="0">All Ratings</option>
+                    <option value="4">4★ & Above</option>
+                    <option value="4.5">4.5★ & Above</option>
+
+                </select>
+
+            </div>
+
+
+            <!-- STOCK FILTER -->
+            <div class="filter-group">
+
+                <label class="filter-option">
+                    <input type="checkbox" id="stock-filter">
+                    In Stock Only
+                </label>
+
+            </div>
+
+        </aside>
+
+
+        <!-- PRODUCTS SECTION -->
+        <div class="catalog-products">
+
+            <div class="catalog-toolbar">
+
+                <div>
+                    <h2>All Products</h2>
+
+                    <p id="product-count" aria-live="polite">
+                        Loading products...
+                    </p>
+                </div>
+
+                <label class="sort-control">
+
+                    <span>Sort by:</span>
+
+                    <select id="sort-filter">
+
+                        <option value="default">
+                            Recommended
+                        </option>
+
+                        <option value="price-low">
+                            Price: Low to High
+                        </option>
+
+                        <option value="price-high">
+                            Price: High to Low
+                        </option>
+
+                        <option value="rating">
+                            Highest Rated
+                        </option>
+
+                        <option value="name">
+                            Name: A to Z
+                        </option>
+
+                    </select>
+
+                </label>
+
+            </div>
+
+
+            <!-- PRODUCTS WILL BE INSERTED HERE -->
+            <div id="catalog-grid" class="product-grid">
+
+                <p class="loading-message">
+                    Loading products...
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+</main>
+
+
+<!-- FOOTER -->
+<footer class="site-footer">
+
+    <div class="container footer-content">
+
+        <div>
+
+            <a href="index.html" class="logo footer-logo">
+                Nova<span>Mart</span>
+            </a>
+
+            <p>Your destination for discovering great products.</p>
+
+        </div>
+
+        <div class="footer-links">
+
+            <a href="index.html">Home</a>
+            <a href="products.html">Products</a>
+            <a href="cart.html">Shopping Cart</a>
+
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+
+        <p>© 2026 NovaMart | Educational Mini-Project</p>
+
+    </div>
+
+</footer>
+
+
+</body>
+
+</html>

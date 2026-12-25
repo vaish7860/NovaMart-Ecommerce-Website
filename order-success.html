@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+
+<title>Order Confirmed | NovaMart</title>
+
+<link rel="stylesheet" href="css/style.css">
+
+<script src="js/app.js" defer></script>
+<script src="js/order-success.js" defer></script>
+
+
+</head>
+
+<body>
+
+
+<!-- HEADER -->
+
+<header class="site-header">
+
+    <nav class="navbar container">
+
+        <a href="index.html" class="logo">
+            Nova<span>Mart</span>
+        </a>
+
+        <div class="nav-actions">
+
+            <a href="products.html" class="login-link">
+                Continue Shopping
+            </a>
+
+            <a href="cart.html" class="cart-link">
+                🛒 Cart
+                <span id="cart-count">0</span>
+            </a>
+
+        </div>
+
+    </nav>
+
+</header>
+
+
+<!-- ORDER CONFIRMATION -->
+
+<main class="container order-success-page">
+
+    <section class="success-hero">
+
+        <div class="success-icon" aria-hidden="true">
+            ✓
+        </div>
+
+        <p class="eyebrow">ORDER CONFIRMATION</p>
+
+        <h1 id="success-heading">Thank You for Your Order!</h1>
+
+        <p id="success-message">
+            Your order has been placed successfully.
+        </p>
+
+        <div class="order-number-box">
+
+            <span>YOUR ORDER NUMBER</span>
+
+            <strong id="order-number">Loading...</strong>
+
+            <button
+                type="button"
+                id="copy-order-button"
+                class="copy-order-button"
+            >
+                Copy Order ID
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <div id="order-error" class="order-error" role="alert" hidden>
+
+        <h2>No Recent Order Found</h2>
+
+        <p>
+            We couldn't find a recently placed order in this browser.
+            Please visit the products page to continue shopping.
+        </p>
+
+        <a href="products.html" class="success-primary-button">
+            Browse Products
+        </a>
+
+    </div>
+
+
+    <div id="order-content" class="order-content">
+
+        <section class="order-info-card">
+
+            <div class="order-section-heading">
+
+                <span>📦</span>
+
+                <div>
+                    <h2>Order Details</h2>
+                    <p>Here is a summary of your purchase.</p>
+                </div>
+
+            </div>
+
+            <div id="confirmed-order-items" class="confirmed-order-items"></div>
+
+            <div class="confirmed-price-summary">
+
+                <div class="confirmed-price-row">
+
+                    <span>Subtotal</span>
+
+                    <strong id="confirmed-subtotal">₹0</strong>
+
+                </div>
+
+                <div class="confirmed-price-row">
+
+                    <span>Delivery Charge</span>
+
+                    <strong id="confirmed-delivery">FREE</strong>
+
+                </div>
+
+                <div class="confirmed-price-row confirmed-grand-total">
+
+                    <span>Total Amount</span>
+
+                    <strong id="confirmed-total">₹0</strong>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <section class="order-info-card">
+
+            <div class="order-section-heading">
+
+                <span>🚚</span>
+
+                <div>
+                    <h2>Delivery Information</h2>
+                    <p>Your order will be associated with these details.</p>
+                </div>
+
+            </div>
+
+            <div class="delivery-information">
+
+                <div>
+                    <span>Customer Name</span>
+                    <strong id="confirmed-name">—</strong>
+                </div>
+
+                <div>
+                    <span>Email Address</span>
+                    <strong id="confirmed-email">—</strong>
+                </div>
+
+                <div>
+                    <span>Mobile Number</span>
+                    <strong id="confirmed-phone">—</strong>
+                </div>
+
+                <div>
+                    <span>Delivery Address</span>
+                    <strong id="confirmed-address">—</strong>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <section class="order-payment-card">
+
+            <div>
+                <span class="payment-result-icon">💳</span>
+            </div>
+
+            <div class="payment-result-details">
+
+                <h2>Payment Information</h2>
+
+                <p>
+                    Payment Method:
+                    <strong id="confirmed-payment">Cash on Delivery</strong>
+                </p>
+
+                <p>
+                    Status:
+                    <strong id="confirmed-payment-status">
+                        Demo order
+                    </strong>
+                </p>
+
+                <p class="payment-result-note">
+                    This is an educational project. No real payment has
+                    been collected or processed.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <div class="success-actions">
+
+            <a href="products.html" class="success-primary-button">
+                Continue Shopping
+            </a>
+
+            <button
+                type="button"
+                id="print-order-button"
+                class="success-secondary-button"
+            >
+                Print Order Summary
+            </button>
+
+        </div>
+
+    </div>
+
+</main>
+
+
+<!-- FOOTER -->
+
+<footer class="site-footer">
+
+    <div class="container footer-content">
+
+        <div>
+
+            <a href="index.html" class="logo footer-logo">
+                Nova<span>Mart</span>
+            </a>
+
+            <p>Thank you for shopping with NovaMart!</p>
+
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+
+        <p>© 2026 NovaMart | Educational Mini-Project</p>
+
+    </div>
+
+</footer>
+
+
+</body>
+
+</html>

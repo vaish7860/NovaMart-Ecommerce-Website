@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+
+<meta name="description" content="View product details, prices, ratings, and availability at NovaMart.">
+
+<title>Product Details | NovaMart</title>
+
+<link rel="stylesheet" href="css/style.css">
+
+<script src="js/products.js" defer></script>
+<script src="js/app.js" defer></script>
+<script src="js/product-details.js" defer></script>
+```
+
+</head>
+
+<body>
+
+```
+<!-- HEADER -->
+<header class="site-header">
+
+    <nav class="navbar container">
+
+        <a href="index.html" class="logo">
+            Nova<span>Mart</span>
+        </a>
+
+        <form class="search-form" id="search-form">
+
+            <input
+                type="search"
+                id="search-input"
+                placeholder="Search for products..."
+                aria-label="Search products"
+            >
+
+            <button type="submit" aria-label="Search">
+                🔍
+            </button>
+
+        </form>
+
+        <div class="nav-actions">
+
+            <button
+                id="theme-toggle"
+                class="theme-toggle"
+                type="button"
+                aria-label="Toggle dark mode"
+            >
+                🌙
+            </button>
+
+            <a href="products.html" class="login-link">
+                Products
+            </a>
+
+            <a href="cart.html" class="cart-link">
+                🛒 Cart
+                <span id="cart-count">0</span>
+            </a>
+
+        </div>
+
+    </nav>
+
+</header>
+
+
+<!-- MAIN CONTENT -->
+<main class="container product-details-main">
+
+    <!-- BREADCRUMB -->
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+
+        <a href="index.html">Home</a>
+
+        <span> / </span>
+
+        <a href="products.html">Products</a>
+
+        <span> / </span>
+
+        <span id="breadcrumb-product">Product Details</span>
+
+    </nav>
+
+
+    <!-- PRODUCT DETAILS WILL BE INSERTED HERE -->
+    <section id="product-details-container" class="product-details-container">
+
+        <p class="loading-message">
+            Loading product details...
+        </p>
+
+    </section>
+
+
+    <!-- RELATED PRODUCTS -->
+    <section class="related-products-section">
+
+        <div class="section-heading">
+
+            <div>
+                <p class="eyebrow">YOU MAY ALSO LIKE</p>
+                <h2>Related Products</h2>
+            </div>
+
+            <a href="products.html" class="view-all-link">
+                View All →
+            </a>
+
+        </div>
+
+        <div
+            id="related-products-grid"
+            class="product-grid"
+        ></div>
+
+    </section>
+
+</main>
+
+
+<!-- FOOTER -->
+<footer class="site-footer">
+
+    <div class="container footer-content">
+
+        <div>
+
+            <a href="index.html" class="logo footer-logo">
+                Nova<span>Mart</span>
+            </a>
+
+            <p>Your destination for discovering great products.</p>
+
+        </div>
+
+        <div class="footer-links">
+
+            <a href="index.html">Home</a>
+            <a href="products.html">Products</a>
+            <a href="cart.html">Shopping Cart</a>
+
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        <p>© 2026 NovaMart | Educational Mini-Project</p>
+    </div>
+
+</footer>
+
+
+</body>
+
+</html>

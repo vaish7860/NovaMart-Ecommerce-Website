@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+
+<meta name="description"
+      content="Discover electronics, fashion, footwear, and more at NovaMart.">
+
+<title>NovaMart | Discover More. Shop Better.</title>
+
+<link rel="stylesheet" href="css/style.css">
+
+<script src="js/products.js" defer></script>
+<script src="js/app.js" defer></script>
+
+
+</head>
+
+<body>
+
+
+<!-- Header -->
+<header class="site-header">
+
+    <nav class="navbar container">
+
+        <a href="index.html" class="logo">
+            Nova<span>Mart</span>
+        </a>
+
+        <form class="search-form" id="search-form">
+            <input
+                type="search"
+                id="search-input"
+                placeholder="Search for products..."
+                aria-label="Search products"
+            >
+
+            <button type="submit" aria-label="Search">
+                🔍
+            </button>
+        </form>
+
+        <div class="nav-actions">
+
+            <button
+                id="theme-toggle"
+                class="theme-toggle"
+                type="button"
+                aria-label="Toggle dark mode"
+            >
+                🌙
+            </button>
+
+            <a href="login.html" class="login-link">
+                Login
+            </a>
+
+            <a href="cart.html" class="cart-link">
+                🛒 Cart
+                <span id="cart-count">0</span>
+            </a>
+
+        </div>
+
+    </nav>
+
+    <!-- Product Categories -->
+    <div class="category-navigation">
+
+        <div class="container category-navigation-inner">
+
+            <a href="products.html">All Products</a>
+
+            <a href="products.html?category=electronics">
+                Electronics
+            </a>
+
+            <a href="products.html?category=fashion">
+                Fashion
+            </a>
+
+            <a href="products.html?category=footwear">
+                Footwear
+            </a>
+
+            <a href="products.html?category=accessories">
+                Accessories
+            </a>
+
+            <a href="products.html?category=home">
+                Home & Living
+            </a>
+
+        </div>
+
+    </div>
+
+</header>
+
+
+<!-- Main Content -->
+<main>
+
+    <!-- Hero Section -->
+    <section class="hero-section">
+
+        <div class="container hero-content">
+
+            <div class="hero-text">
+
+                <p class="eyebrow">
+                    WELCOME TO NOVAMART
+                </p>
+
+                <h1>
+                    Discover More.
+                    <span>Shop Better.</span>
+                </h1>
+
+                <p class="hero-description">
+                    Explore your favorite products across electronics,
+                    fashion, footwear, and accessories.
+                    Great finds are just a click away.
+                </p>
+
+                <a href="products.html" class="primary-button">
+                    Explore Products →
+                </a>
+
+            </div>
+
+            <div class="hero-visual" aria-hidden="true">
+
+                <div class="hero-circle">
+                    <span class="hero-emoji">🛍️</span>
+                </div>
+
+                <div class="floating-card floating-card-one">
+                    ✨ Amazing Finds
+                </div>
+
+                <div class="floating-card floating-card-two">
+                    🎁 Happy Shopping
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Benefits Section -->
+    <section class="benefits-section">
+
+        <div class="container benefits-grid">
+
+            <article class="benefit-card">
+                <span>🚚</span>
+
+                <div>
+                    <h3>Easy Shopping</h3>
+                    <p>Browse products with ease</p>
+                </div>
+            </article>
+
+            <article class="benefit-card">
+                <span>💳</span>
+
+                <div>
+                    <h3>Flexible Payments</h3>
+                    <p>Explore convenient options</p>
+                </div>
+            </article>
+
+            <article class="benefit-card">
+                <span>⭐</span>
+
+                <div>
+                    <h3>Discover Favorites</h3>
+                    <p>Find products you'll love</p>
+                </div>
+            </article>
+
+        </div>
+
+    </section>
+
+
+    <!-- Categories -->
+    <section class="section container">
+
+        <div class="section-heading">
+
+            <div>
+                <p class="eyebrow">EXPLORE OUR COLLECTION</p>
+                <h2>Shop by Category</h2>
+            </div>
+
+            <a href="products.html" class="text-link">
+                View All →
+            </a>
+
+        </div>
+
+        <div class="category-grid">
+
+            <a href="products.html?category=electronics"
+               class="category-card">
+
+                <span class="category-icon">🎧</span>
+                <h3>Electronics</h3>
+                <p>Explore modern gadgets</p>
+
+            </a>
+
+            <a href="products.html?category=fashion"
+               class="category-card">
+
+                <span class="category-icon">👕</span>
+                <h3>Fashion</h3>
+                <p>Refresh your wardrobe</p>
+
+            </a>
+
+            <a href="products.html?category=footwear"
+               class="category-card">
+
+                <span class="category-icon">👟</span>
+                <h3>Footwear</h3>
+                <p>Find your perfect pair</p>
+
+            </a>
+
+            <a href="products.html?category=accessories"
+               class="category-card">
+
+                <span class="category-icon">⌚</span>
+                <h3>Accessories</h3>
+                <p>Complete your style</p>
+
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- Featured Products -->
+    <section class="section featured-section">
+
+        <div class="container">
+
+            <div class="section-heading">
+
+                <div>
+                    <p class="eyebrow">OUR TOP PICKS</p>
+                    <h2>Featured Products</h2>
+                </div>
+
+                <a href="products.html" class="text-link">
+                    Explore All →
+                </a>
+
+            </div>
+
+            <div id="featured-products" class="product-grid">
+
+                <p class="loading-message">
+                    Loading featured products...
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Promotional Section -->
+    <section class="container promotion-section">
+
+        <div class="promotion-content">
+
+            <p class="eyebrow">YOUR NEXT FAVORITE FIND</p>
+
+            <h2>Make Every Shopping Moment Special</h2>
+
+            <p>
+                Browse our collection, discover new favorites,
+                and find something special for yourself.
+            </p>
+
+            <a href="products.html" class="secondary-button">
+                Start Shopping →
+            </a>
+
+        </div>
+
+        <div class="promotion-visual" aria-hidden="true">
+            🎁
+        </div>
+
+    </section>
+
+</main>
+
+
+<!-- Footer -->
+<footer class="site-footer">
+
+    <div class="container footer-content">
+
+        <div>
+            <a href="index.html" class="logo footer-logo">
+                Nova<span>Mart</span>
+            </a>
+
+            <p>Your destination for discovering great products.</p>
+        </div>
+
+        <div class="footer-links">
+
+            <a href="products.html">Products</a>
+            <a href="wishlist.html">Wishlist</a>
+            <a href="cart.html">Shopping Cart</a>
+            <a href="login.html">My Account</a>
+            <a href="order-history.html">My Orders</a>
+
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        <p>© 2026 NovaMart | Educational Mini-Project</p>
+    </div>
+
+</footer>
+```
+
+</body>
+
+</html>

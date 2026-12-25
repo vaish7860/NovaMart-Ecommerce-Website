@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+
+<title>My Orders | NovaMart</title>
+
+<link rel="stylesheet" href="css/style.css">
+
+<script src="js/app.js" defer></script>
+<script src="js/order-history.js" defer></script>
+
+
+</head>
+
+<body>
+
+
+<!-- HEADER -->
+
+<header class="site-header">
+
+    <nav class="navbar container">
+
+        <a href="index.html" class="logo">
+            Nova<span>Mart</span>
+        </a>
+
+        <div class="nav-actions">
+
+            <a href="products.html" class="login-link">
+                Continue Shopping
+            </a>
+
+            <a href="cart.html" class="cart-link">
+                🛒 Cart
+                <span id="cart-count">0</span>
+            </a>
+
+        </div>
+
+    </nav>
+
+</header>
+
+
+<!-- ORDER HISTORY -->
+
+<main class="container order-history-page">
+
+    <section class="order-history-heading">
+
+        <p class="eyebrow">YOUR ACCOUNT</p>
+
+        <h1>My Orders 📦</h1>
+
+        <p>
+            Keep track of your purchases and view your order details
+            in one place.
+        </p>
+
+    </section>
+
+
+    <!-- ORDER SUMMARY -->
+
+    <section class="order-statistics">
+
+        <div class="order-stat-card">
+
+            <span class="order-stat-icon">📦</span>
+
+            <div>
+                <p>Total Orders</p>
+                <h2 id="total-orders">0</h2>
+            </div>
+
+        </div>
+
+
+        <div class="order-stat-card">
+
+            <span class="order-stat-icon">💰</span>
+
+            <div>
+                <p>Total Order Value</p>
+                <h2 id="total-order-value">₹0</h2>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- FILTER -->
+
+    <section class="order-history-toolbar">
+
+        <div>
+            <h2>Order History</h2>
+            <p id="order-count-message">Loading your orders...</p>
+        </div>
+
+        <label for="order-filter">
+            Filter:
+
+            <select id="order-filter">
+
+                <option value="all">All Orders</option>
+                <option value="recent">Last 30 Days</option>
+
+            </select>
+
+        </label>
+
+    </section>
+
+
+    <!-- ORDERS WILL BE INSERTED HERE -->
+
+    <section
+        id="order-history-list"
+        class="order-history-list"
+        aria-live="polite"
+    ></section>
+
+
+    <!-- EMPTY STATE -->
+
+    <section id="empty-orders" class="empty-orders" hidden>
+
+        <div class="empty-orders-icon">🛍️</div>
+
+        <h2>No Orders Found</h2>
+
+        <p id="empty-orders-message">
+            You haven't placed any orders yet.
+            Explore our products and find something you love!
+        </p>
+
+        <a href="products.html" class="history-shop-button">
+            Start Shopping
+        </a>
+
+    </section>
+
+
+    <!-- FOOTER NOTE -->
+
+    <section class="order-history-note">
+
+        <span>🔒</span>
+
+        <p>
+            Your order history is stored locally in this browser
+            for this educational project.
+        </p>
+
+    </section>
+
+</main>
+
+
+<!-- FOOTER -->
+
+<footer class="site-footer">
+
+    <div class="container footer-content">
+
+        <div>
+
+            <a href="index.html" class="logo footer-logo">
+                Nova<span>Mart</span>
+            </a>
+
+            <p>Your everyday shopping destination.</p>
+
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+
+        <p>© 2026 NovaMart | Educational Mini-Project</p>
+
+    </div>
+
+</footer>
+
+
+</body>
+
+</html>
